@@ -1,6 +1,4 @@
-# Module 2 Group Assignment
-
-CSCI 5117, Fall 2025, [assignment description](https://canvas.umn.edu/courses/518559/pages/project-2)
+# MovieSim
 
 ## App Info:
 
